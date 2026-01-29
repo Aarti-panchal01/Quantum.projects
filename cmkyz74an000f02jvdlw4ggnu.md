@@ -5,7 +5,6 @@ seoDescription: "An interactive Python simulation modeling energy levels in semi
 datePublished: Thu Jan 29 2026 04:50:25 GMT+0000 (Coordinated Universal Time)
 cuid: cmkyz74an000f02jvdlw4ggnu
 slug: semiconductorqdproject
-cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1769661919901/75ee9fa6-7221-4898-a631-f380d9196464.png
 ogImage: https://cdn.hashnode.com/res/hashnode/image/upload/v1769661970792/2ae86afd-81d9-4a76-8dee-b51d0ffc8f49.png
 tags: python, physics, quantum-computing, datavisualization
 
